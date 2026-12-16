@@ -15,7 +15,7 @@ bool isPalindrome(string str){
 }
 
 int main(){
-    string str = "mjadam";
+    string str = "madam";
     cout<<(isPalindrome(str)==true ? "Palindrome" : "Not Palindrome");
     return 0;
 }
