@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std;
-int primeCount(int n){
+bool primeCount(int n){
     for(int i=2; i*i<=n; i++){
         if(n % i == 0){
             return false;
